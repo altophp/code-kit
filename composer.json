@@ -30,7 +30,7 @@
         }
     ],
     "require": {
-        "php": "^8.4",
+        "php": ">=8.4",
         "alto/code-highlight": "^1.1",
         "alto/code-slicer": "^0.7",
         "alto/code-snippet": "^0.7"
