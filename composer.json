@@ -32,8 +32,8 @@
     "require": {
         "php": ">=8.4",
         "alto/code-highlight": "^1.1",
-        "alto/code-slicer": "^0.7",
-        "alto/code-snippet": "^0.7"
+        "alto/code-slicer": "^0.8",
+        "alto/code-snippet": "^0.8"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.94",
